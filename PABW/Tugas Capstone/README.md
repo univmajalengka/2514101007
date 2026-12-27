@@ -6,7 +6,7 @@ pemesanan paket wisata di Kabupaten Majalengka.
 
 ## Hosting
 
-- URL: https://alamat-web-kamu.infinityfreeapp.com/index.php
+- URL: (https://ramdhan.great-site.net/explore_majalengka/)
 - Hosting: InfinityFree
 
 ## Fitur
